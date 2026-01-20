@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project1_ApiDemo", "NetCoreAI.Project1_ApiDemo\NetCoreAI.Project1_ApiDemo.csproj", "{5CB4BF03-ED43-4C99-BDA6-EEF41D24AA32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project2_ApiConsumeUI", "NetCoreAI.Project2_ApiConsumeUI\NetCoreAI.Project2_ApiConsumeUI.csproj", "{584109CF-9E30-4FCF-A613-155C16E18E87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project3_RapidApi", "NetCoreAI.Project3_RapidApi\NetCoreAI.Project3_RapidApi.csproj", "{6823B246-90A7-46B1-BBEC-8D47A06829FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project4_GemınıChat", "NetCoreAI.Project4_GemınıChat\NetCoreAI.Project4_GemınıChat.csproj", "{B475B974-9104-40EF-A47F-1595027E5A62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project5_GemınıAudioTranskript", "NetCoreAI.Project4_GemınıAudioTranskript\NetCoreAI.Project5_GemınıAudioTranskript.csproj", "{05442B2E-D8DF-4082-9629-5A027DCB5FF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project6_Gemıni_İmage", "NetCoreAI.Project6_Gemıni_İmage\NetCoreAI.Project6_Gemıni_İmage.csproj", "{26BAF1BA-D1D4-4961-A989-D8F85A4ADD48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5CB4BF03-ED43-4C99-BDA6-EEF41D24AA32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CB4BF03-ED43-4C99-BDA6-EEF41D24AA32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CB4BF03-ED43-4C99-BDA6-EEF41D24AA32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CB4BF03-ED43-4C99-BDA6-EEF41D24AA32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{584109CF-9E30-4FCF-A613-155C16E18E87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{584109CF-9E30-4FCF-A613-155C16E18E87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{584109CF-9E30-4FCF-A613-155C16E18E87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{584109CF-9E30-4FCF-A613-155C16E18E87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6823B246-90A7-46B1-BBEC-8D47A06829FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6823B246-90A7-46B1-BBEC-8D47A06829FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6823B246-90A7-46B1-BBEC-8D47A06829FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6823B246-90A7-46B1-BBEC-8D47A06829FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B475B974-9104-40EF-A47F-1595027E5A62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B475B974-9104-40EF-A47F-1595027E5A62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B475B974-9104-40EF-A47F-1595027E5A62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B475B974-9104-40EF-A47F-1595027E5A62}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05442B2E-D8DF-4082-9629-5A027DCB5FF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05442B2E-D8DF-4082-9629-5A027DCB5FF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05442B2E-D8DF-4082-9629-5A027DCB5FF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05442B2E-D8DF-4082-9629-5A027DCB5FF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26BAF1BA-D1D4-4961-A989-D8F85A4ADD48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26BAF1BA-D1D4-4961-A989-D8F85A4ADD48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26BAF1BA-D1D4-4961-A989-D8F85A4ADD48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26BAF1BA-D1D4-4961-A989-D8F85A4ADD48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1AFE0D13-B17F-4127-AF21-5AB179717D68}
+	EndGlobalSection
+EndGlobal

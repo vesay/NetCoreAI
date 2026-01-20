@@ -1,0 +1,1 @@
+﻿// udemydeki kodlarla birlikte git ama gemini olucak şekilde ayarlaman gerekiyor eğer hata alırsan da ses dosyasında olabilir ismiyle alakalı
