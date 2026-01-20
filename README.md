@@ -1,9 +1,3 @@
-﻿Harika! README dosyanı oluşturduysan, geriye sadece içini o istediğin detaylarla doldurmak kaldı. Senin için hem projelerin yapısını anlatan, hem yapay zeka özelliklerini vurgulayan hem de o kritik "API Key" uyarısını yapan profesyonel bir metin hazırladım.
-
-Aşağıdaki metni kopyalayıp, oluşturduğun README dosyasının içine yapıştırıp kaydetmen yeterli.
-
-Kopyalanacak Metin (README İçeriği):
-Markdown
 # 🚀 .NET Core AI & Architecture Hub
 
 Bu depo (repository), .NET Core dünyasını keşfederken geliştirdiğim **API yönetimi**, **Modern Mimari** ve **Yapay Zeka (Google Gemini)** entegrasyonlarını içeren kapsamlı bir çalışma alanıdır.
