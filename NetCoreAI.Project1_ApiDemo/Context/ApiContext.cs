@@ -8,7 +8,7 @@ namespace NetCoreAI.Project1_ApiDemo.Context
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=DESKTOP-VRGQ55K\\SQLEXPRESS;initial catalog=ApiAIDb;integrated security=true;trustservercertificate=true");
+            optionsBuilder.UseSqlServer("kendi adresimiz");
         }
        public DbSet<Customer> Customers { get; set; }
 

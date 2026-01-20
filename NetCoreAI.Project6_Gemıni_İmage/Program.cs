@@ -14,22 +14,8 @@ class program
     {
         public static async Task Main(string[] args)
         {
-            string secretsFilePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "secrets.json");
-
-            if (!File.Exists(secretsFilePath))
-            {
-                Console.WriteLine("Hata: secrets.json dosyası bulunamadı! Lütfen oluşturup 'Copy to Output' ayarını yaptığından emin ol.");
-                return;
-            }
-
-            string jsonString = File.ReadAllText(secretsFilePath);
-
             // 1. API Anahtarınız
-            string apiKey = "";
-            using (JsonDocument doc = JsonDocument.Parse(jsonString))
-            {
-                apiKey = doc.RootElement.GetProperty("GeminiApiKey").GetString();
-            }
+            string apiKey = "api key gelicek";
 
             // SEÇİLEN MODEL: Listede bulduğumuz "gemini-2.0-flash-exp"
             string url = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key={apiKey}";

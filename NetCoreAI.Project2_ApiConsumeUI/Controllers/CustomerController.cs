@@ -53,7 +53,7 @@ namespace NetCoreAI.Project2_ApiConsumeUI.Controllers
                 return RedirectToAction("CustomerList");
             }
 
-            // Hata olursa yine boş dönsün (İstersen buradaki breakpointleri kaldırabilirsin artık)    //udemy 13.ders
+            // Hata olursa yine boş dönsün (İstersen buradaki breakpointleri kaldırabilirsin artık)    
             return View();
         }
         public async Task<IActionResult> DeleteCustomer(int id)
