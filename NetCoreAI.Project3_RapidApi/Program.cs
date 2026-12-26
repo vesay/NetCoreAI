@@ -5,13 +5,17 @@ using System.Net.Http.Headers;
 // HttpClient nesnesini oluşturman lazım (Eğer yukarıda tanımlı değilse)
 var client = new HttpClient();
 
+// Anahtar koda yazılmaz, RAPIDAPI_KEY ortam değişkeninden okunur
+var rapidApiKey = Environment.GetEnvironmentVariable("RAPIDAPI_KEY")
+    ?? throw new InvalidOperationException("RAPIDAPI_KEY ortam değişkeni tanımlı değil.");
+
 var request = new HttpRequestMessage
 {
     Method = HttpMethod.Get,
     RequestUri = new Uri("https://imdb-top-100-movies.p.rapidapi.com/series/"),
     Headers =
     {
-        { "x-rapidapi-key", "REMOVED" },
+        { "x-rapidapi-key", rapidApiKey },
         { "x-rapidapi-host", "imdb-top-100-movies.p.rapidapi.com" },
     },
 };

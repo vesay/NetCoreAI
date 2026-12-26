@@ -23,7 +23,7 @@ class Program
 
         // 2. HttpClient ve endpoint ayarları
         using var httpClient = new HttpClient();
-        var endpoint = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=REMOVED"; //"; //var endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key";
+        var endpoint = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={apiKey}"; //"; //var endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key";
         // httpClient.DefaultRequestHeaders.Add("X-goog-api-key", apiKey);
 
         // 3. Sohbet geçmişini tutmak için bir liste oluşturuyoruz
